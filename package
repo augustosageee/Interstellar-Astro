@@ -1,0 +1,9 @@
+--- package.json
+-    "build": "astro check && astro build",
++    "build": "astro build && astro check",
+-    "@astrojs/react": "latest",
++    "@astrojs/react": "^4.4.2",
+-    "@mercuryworkshop/scramjet": "https://github.com/MercuryWorkshop/scramjet/releases/download/latest/mercuryworkshop-scramjet-2.0.0-alpha.tgz",
++    "@mercuryworkshop/scramjet": "2.0.67-alpha.2",
+-    "vite-plugin-static-copy": "^3.1.4"
++    "vite-plugin-static-copy": "3.2.0"
